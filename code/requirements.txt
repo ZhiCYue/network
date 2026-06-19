@@ -1,0 +1,4 @@
+# Level 3、4 的造包/抓包练习需要 Scapy
+# 安装： pip3 install -r requirements.txt
+# Level 1、2、5(模拟) 只用标准库，无需安装任何东西。
+scapy>=2.5.0
