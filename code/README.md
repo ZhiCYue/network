@@ -42,7 +42,7 @@ pip3 install -r requirements.txt
 
 - **macOS / Linux / Windows**：Level 1、2、5(模拟) 通用。
 - **Scapy（Level 3、4）**：macOS/Linux 需 `sudo`；Windows 需以管理员身份运行并装 Npcap。
-- **`level5_netns_topo.sh` 仅 Linux**。macOS 用户可用 Linux 虚拟机/容器，或改用 Mininet
-  （`sudo mn --topo single,2 --test pingall`）。
+- **`level5_netns_topo.sh` / `level5b_netns_router.sh` 仅 Linux**。macOS/Windows 用户
+  请按 [`run_in_docker.md`](run_in_docker.md) 用 Docker 容器运行，或用 Linux 虚拟机 / Mininet。
 
 > ⚠️ 造包/抓包只在你**有权操作的网络**里练习。
